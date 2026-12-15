@@ -15,9 +15,9 @@ const App = () => {
     <div>
       <Navbar />
       <div className='card'>
-        <h1>Ritik Kumar  {user}{result}</h1>
+        <h1>Ritik Kumar Gupta  {user}{result}</h1>
         <h2>And I Am  {age} Years Old</h2>
-        {<p> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci sit error voluptas laudantium culpa, dolores qui deleniti corrupti, aspernatur nostrum tempora! Mollitia ipsum autem in recusandae molestias possimus enim laboriosam.</p>}
+        {<p> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci sit error voluptas laudantium culpa, dolores qui deleniti corrupti, aspernatur nostrum tempora! Mollitia ipsum autem in recusandae molestias possimus enim laboriosam.Hey ! how are you .</p>}
 
       </div>
       {Card()}
